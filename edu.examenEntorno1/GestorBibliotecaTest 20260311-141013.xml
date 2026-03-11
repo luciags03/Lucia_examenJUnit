@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="GestorBibliotecaTest" project="edu.examenEntorno1" tests="4" started="4" failures="0" errors="0" ignored="0">
+  <testsuite name="controladores.GestorBibliotecaTest" time="0.039" displayname="GestorBibliotecaTest" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]">
+    <testcase name="devolverLote" classname="controladores.GestorBibliotecaTest" time="0.023" displayname="devolverLote()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:devolverLote()]"/>
+    <testcase name="prestarLibro" classname="controladores.GestorBibliotecaTest" time="0.007" displayname="prestarLibro()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:prestarLibro()]"/>
+    <testcase name="devolverLibro" classname="controladores.GestorBibliotecaTest" time="0.005" displayname="devolverLibro()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:devolverLibro()]"/>
+    <testcase name="getStock" classname="controladores.GestorBibliotecaTest" time="0.001" displayname="getStock()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorBibliotecaTest]/[method:getStock()]"/>
+  </testsuite>
+</testrun>

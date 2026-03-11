@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="GestorSuscripcionesTest" project="edu.examenEntorno1" tests="3" started="3" failures="0" errors="0" ignored="0">
+  <testsuite name="controladores.GestorSuscripcionesTest" time="0.054" displayname="GestorSuscripcionesTest" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]">
+    <testcase name="calcularCosto" classname="controladores.GestorSuscripcionesTest" time="0.041" displayname="calcularCosto()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:calcularCosto()]"/>
+    <testcase name="puedeVerEstreno" classname="controladores.GestorSuscripcionesTest" time="0.009" displayname="puedeVerEstreno()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:puedeVerEstreno()]"/>
+    <testcase name="cambiarPlan" classname="controladores.GestorSuscripcionesTest" time="0.002" displayname="cambiarPlan()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorSuscripcionesTest]/[method:cambiarPlan()]"/>
+  </testsuite>
+</testrun>
